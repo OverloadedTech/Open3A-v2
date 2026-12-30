@@ -1,0 +1,60 @@
+name: Fit report
+description: Tell us how a print fits your Phone (3a)
+title: "Fit report: "
+body:
+  - type: dropdown
+    id: file
+    attributes:
+      label: What did you print?
+      options:
+        - Fit test
+        - Slots
+        - Dots
+        - My own version
+    validations:
+      required: true
+  - type: dropdown
+    id: fit
+    attributes:
+      label: How is the overall fit?
+      options:
+        - Good
+        - Too tight
+        - Too loose
+        - Only printed the fit test
+    validations:
+      required: true
+  - type: dropdown
+    id: lights
+    attributes:
+      label: Are the light strips centred in their openings?
+      options:
+        - "Yes"
+        - Slightly off, but no light is blocked
+        - "No, some light is blocked"
+    validations:
+      required: true
+  - type: dropdown
+    id: camera
+    attributes:
+      label: Does a ruler laid across the back touch the camera glass?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: input
+    id: camera-height
+    attributes:
+      label: How far does the camera glass stand out from the back of the phone, in mm?
+      description: Measure without the case. Leave this empty if you don't have calipers.
+  - type: input
+    id: print
+    attributes:
+      label: Printer, TPU and settings
+      placeholder: Printer model, TPU 95A, 0.2 mm layers, 4 walls
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Buttons, speaker, microphones, charging port, and which way anything is off. Photos help a lot.
